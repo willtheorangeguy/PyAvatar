@@ -9,6 +9,10 @@ updates:
         update-types: ["version-update:semver-patch"]
   - package-ecosystem: "pip"
     directory: "/"
+    groups:
+      pytest:
+        patterns:
+          - "pytest*"
     schedule:
       interval: "daily"
     ignore:
